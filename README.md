@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,499 · **Forks**: 3,103 · **Open issues**: 13,514 · **Contributors**: 1,087
+- **Stars**: 43,532 · **Forks**: 3,107 · **Open issues**: 13,514 · **Contributors**: 1,087
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 9537 · **Open PRs**: 50 · **Closed issues**: 10876 · **Open issues**: 2638 · **Commits**: 36058
+- **Releases**: 21 · **Merged PRs**: 9537 · **Open PRs**: 50 · **Closed issues**: 10877 · **Open issues**: 2637 · **Commits**: 36058
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 0 | 0 | 0 | 3 | 0 | 0 |
-| last720d | 2024-12-11 | 3 | 1254 | 49 | 1309 | 666 | 4134 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-07 | 0 | 0 | 0 | 3 | 0 | 0 |
+| last720d | 2024-12-12 | 3 | 1253 | 49 | 1307 | 665 | 4128 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for zig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:34:11Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:27:26Z._
