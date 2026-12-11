@@ -26,13 +26,13 @@ x install zig
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.2 / 10**
+总评分: **4.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 10/24 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Token-Permissions** (-1/10) — No tokens found
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install zig
 
 ## 流行度
 
-- **Star**: 43,637 · **Fork**: 3,109 · **开放 issue**: 13,514 · **贡献者**: 1,125
+- **Star**: 43,637 · **Fork**: 3,106 · **开放 issue**: 13,514 · **贡献者**: 1,125
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 9537 · **开放 PR**: 10 · **已关闭 issue**: 10972 · **开放 issue**: 2542 · **提交数**: 41997
+- **发布数**: 21 · **已合并 PR**: 9537 · **开放 PR**: 9 · **已关闭 issue**: 10972 · **开放 issue**: 2542 · **提交数**: 41997
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 411 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 1143 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 1279 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 1625 |
-| 360d | 2025-12-15 | 0 | 0 | 0 | 3 | 0 | 2102 |
-| last720d | 2024-12-20 | 3 | 1225 | 10 | 1309 | 635 | 9970 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 411 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 1143 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 1279 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 1625 |
+| 360d | 2025-12-16 | 0 | 0 | 0 | 3 | 0 | 2102 |
+| last720d | 2024-12-21 | 3 | 1224 | 9 | 1307 | 631 | 9970 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ zig 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:22:26Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:06:13Z._
