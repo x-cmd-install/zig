@@ -1,51 +1,3 @@
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.15.2
-  origversion: null
-  status: legacy
-  summary: General purpose programming language and toolchain
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.11.0
-  origversion: null
-  status: legacy
-  summary: General purpose programming language and toolchain
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.13.0
-  origversion: null
-  status: legacy
-  summary: General purpose programming language and toolchain
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.14.1
-  origversion: null
-  status: legacy
-  summary: General purpose programming language and toolchain
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.12.1
-  origversion: null
-  status: legacy
-  summary: General purpose programming language and toolchain
-- repo: gnuguix
-  srcname: zig
-  binname: zig
-  visiblename: zig
-  version: 0.16.0
-  origversion: null
-  status: outdated
-  summary: General purpose programming language and toolchain
 - repo: aerynos
   srcname: zig
   visiblename: zig
@@ -99,6 +51,18 @@
     - lauren@selfisekai.rocks
   licenses:
     - MIT
+- repo: aur
+  srcname: zig0.11-bin
+  binname: zig0.11-bin
+  visiblename: zig0.11-bin
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: legacy
+  summary: A general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: zig
@@ -177,13 +141,6 @@
     - lauren@selfisekai.rocks
   licenses:
     - MIT
-- repo: homebrew
-  srcname: zig
-  visiblename: zig
-  version: 0.17.1
-  origversion: null
-  status: newest
-  summary: Programming language designed for robustness, optimality, and clarity
 - repo: alpine_3_24
   subrepo: community
   srcname: zig
@@ -389,18 +346,6 @@
   origversion: 0.10.1-3
   status: legacy
   summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - vitaliikuzhdin@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: zig0.11-bin
-  binname: zig0.11-bin
-  visiblename: zig0.11-bin
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: legacy
-  summary: A general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
   maintainers:
     - vitaliikuzhdin@aur
   licenses:
@@ -760,6 +705,18 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-lang
+- repo: freebsd
+  srcname: lang/zig016
+  binname: zig016
+  visiblename: lang/zig016
+  version: 0.16.0
+  origversion: null
+  status: legacy
+  summary: Language designed for robustness, optimality, and maintainability
+  maintainers:
+    - bsd@orsolic.org
+  categories:
+    - lang
 - repo: fedora_40
   subrepo: release
   srcname: zig
@@ -867,23 +824,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: zig
-  binnames:
-    - zig
-    - zig-libs
-    - zig-doc
-    - zig-rpm-macros
-  visiblename: zig
-  version: 0.16.0
-  origversion: 0.16.0-1.fc43
-  status: outdated
-  summary: Programming language for maintaining robust, optimal, and reusable software
-  licenses:
-    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: zig
   binnames:
@@ -895,6 +835,23 @@
   version: 0.14.1
   origversion: 0.14.1-2.fc43
   status: legacy
+  summary: Programming language for maintaining robust, optimal, and reusable software
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: zig
+  binnames:
+    - zig
+    - zig-libs
+    - zig-doc
+    - zig-rpm-macros
+  visiblename: zig
+  version: 0.16.0
+  origversion: 0.16.0-1.fc43
+  status: outdated
   summary: Programming language for maintaining robust, optimal, and reusable software
   licenses:
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
@@ -951,13 +908,6 @@
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: zig@0.14
-  visiblename: zig@0.14
-  version: 0.14.1
-  origversion: null
-  status: legacy
-  summary: Programming language designed for robustness, optimality, and clarity
 - repo: fedora_rawhide
   subrepo: development
   srcname: zig
@@ -980,18 +930,6 @@
   binname: zig015
   visiblename: lang/zig015
   version: 0.15.2
-  origversion: null
-  status: legacy
-  summary: Language designed for robustness, optimality, and maintainability
-  maintainers:
-    - bsd@orsolic.org
-  categories:
-    - lang
-- repo: freebsd
-  srcname: lang/zig016
-  binname: zig016
-  visiblename: lang/zig016
-  version: 0.16.0
   origversion: null
   status: legacy
   summary: Language designed for robustness, optimality, and maintainability
@@ -1025,6 +963,13 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
+- repo: homebrew
+  srcname: zig@0.15
+  visiblename: zig@0.15
+  version: 0.15.2
+  origversion: null
+  status: legacy
+  summary: Programming language designed for robustness, optimality, and clarity
 - repo: gentoo
   srcname: dev-lang/zig
   visiblename: dev-lang/zig
@@ -1059,20 +1004,6 @@
   version: 0.17.1
   origversion: null
   status: newest
-  summary: A robust, optimal, and maintainable programming language
-  maintainers:
-    - bratishkaerik@landless-city.net
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
-  categories:
-    - dev-lang
-- repo: gentoo
-  srcname: dev-lang/zig
-  visiblename: dev-lang/zig
-  version: 0.16.0
-  origversion: null
-  status: legacy
   summary: A robust, optimal, and maintainable programming language
   maintainers:
     - bratishkaerik@landless-city.net
@@ -1123,6 +1054,13 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
+- repo: homebrew
+  srcname: zig@0.16
+  visiblename: zig@0.16
+  version: 0.16.0
+  origversion: null
+  status: legacy
+  summary: Programming language designed for robustness, optimality, and clarity
 - repo: gentoo
   srcname: dev-lang/zig-bin
   visiblename: dev-lang/zig-bin
@@ -1151,9 +1089,36 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
+- repo: nix_stable_24_05
+  srcname: zig_0_10
+  visiblename: zig
+  version: 0.10.1
+  origversion: null
+  status: legacy
+  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+  maintainers:
+    - superjoe30@gmail.com
+    - torres.anderson.85@protonmail.com
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: dev-lang/zig-bin
   visiblename: dev-lang/zig-bin
+  version: 0.16.0
+  origversion: null
+  status: legacy
+  summary: A robust, optimal, and maintainable programming language
+  maintainers:
+    - bratishkaerik@landless-city.net
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
+  categories:
+    - dev-lang
+- repo: gentoo
+  srcname: dev-lang/zig
+  visiblename: dev-lang/zig
   version: 0.16.0
   origversion: null
   status: legacy
@@ -1179,17 +1144,65 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
-- repo: homebrew
-  srcname: zig@0.15
-  visiblename: zig@0.15
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
+  version: 0.12.1
+  origversion: null
+  status: legacy
+  summary: General purpose programming language and toolchain
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
+  version: 0.11.0
+  origversion: null
+  status: legacy
+  summary: General purpose programming language and toolchain
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
+  version: 0.16.0
+  origversion: null
+  status: outdated
+  summary: General purpose programming language and toolchain
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
   version: 0.15.2
   origversion: null
   status: legacy
+  summary: General purpose programming language and toolchain
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
+  version: 0.14.1
+  origversion: null
+  status: legacy
+  summary: General purpose programming language and toolchain
+- repo: gnuguix
+  srcname: zig
+  binname: zig
+  visiblename: zig
+  version: 0.13.0
+  origversion: null
+  status: legacy
+  summary: General purpose programming language and toolchain
+- repo: homebrew
+  srcname: zig
+  visiblename: zig
+  version: 0.17.1
+  origversion: null
+  status: newest
   summary: Programming language designed for robustness, optimality, and clarity
 - repo: homebrew
-  srcname: zig@0.16
-  visiblename: zig@0.16
-  version: 0.16.0
+  srcname: zig@0.14
+  visiblename: zig@0.14
+  version: 0.14.1
   origversion: null
   status: legacy
   summary: Programming language designed for robustness, optimality, and clarity
@@ -1283,6 +1296,19 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
+- repo: nix_stable_24_05
+  srcname: zig_0_11
+  visiblename: zig
+  version: 0.11.0
+  origversion: null
+  status: legacy
+  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+  maintainers:
+    - superjoe30@gmail.com
+    - torres.anderson.85@protonmail.com
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: dev-lang/zig-bin
   visiblename: dev-lang/zig-bin
@@ -1353,76 +1379,88 @@
     - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
   categories:
     - dev-lang
-- repo: macports
-  srcname: lang/zig-0.15
-  binname: zig-0.15
-  visiblename: zig-0.15
-  version: 0.15.2
+- repo: liguros_develop
+  srcname: dev-lang/zig-bin
+  visiblename: dev-lang/zig-bin
+  version: 0.15.1
   origversion: null
   status: legacy
-  summary: Zig programming language 0.15
+  summary: A robust, optimal, and maintainable programming language
+  maintainers:
+    - bratishkaerik@landless-city.net
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
+  categories:
+    - dev-lang
+- repo: liguros_develop
+  srcname: dev-lang/zig
+  visiblename: dev-lang/zig
+  version: 0.15.1
+  origversion: null
+  status: legacy
+  summary: A robust, optimal, and maintainable programming language
+  maintainers:
+    - bratishkaerik@landless-city.net
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
+  categories:
+    - dev-lang
+- repo: liguros_develop
+  srcname: dev-lang/zig-bin
+  visiblename: dev-lang/zig-bin
+  version: 0.16.0
+  origversion: null
+  status: legacy
+  summary: A robust, optimal, and maintainable programming language
+  maintainers:
+    - bratishkaerik@landless-city.net
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
+  categories:
+    - dev-lang
+- repo: liguros_develop
+  srcname: dev-lang/zig
+  visiblename: dev-lang/zig
+  version: 0.16.0
+  origversion: null
+  status: legacy
+  summary: A robust, optimal, and maintainable programming language
+  maintainers:
+    - bratishkaerik@landless-city.net
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
+  categories:
+    - dev-lang
+- repo: macports
+  srcname: lang/zig
+  binname: zig
+  visiblename: zig
+  version: "0.17"
+  origversion: null
+  status: legacy
+  summary: Zig programming language
   maintainers:
     - nomaintainer@macports.org
   licenses:
     - MIT
   categories:
     - lang
-- repo: liguros_develop
-  srcname: dev-lang/zig-bin
-  visiblename: dev-lang/zig-bin
-  version: 0.15.1
+- repo: nix_stable_24_11
+  srcname: zig
+  visiblename: zig
+  version: 0.13.0
   origversion: null
-  status: legacy
-  summary: A robust, optimal, and maintainable programming language
+  status: outdated
+  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
   maintainers:
-    - bratishkaerik@landless-city.net
-    - proxy-maint@gentoo.org
+    - superjoe30@gmail.com
+    - figsoda@pm.me
   licenses:
-    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
-  categories:
-    - dev-lang
-- repo: liguros_develop
-  srcname: dev-lang/zig
-  visiblename: dev-lang/zig
-  version: 0.15.1
-  origversion: null
-  status: legacy
-  summary: A robust, optimal, and maintainable programming language
-  maintainers:
-    - bratishkaerik@landless-city.net
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
-  categories:
-    - dev-lang
-- repo: liguros_develop
-  srcname: dev-lang/zig-bin
-  visiblename: dev-lang/zig-bin
-  version: 0.16.0
-  origversion: null
-  status: legacy
-  summary: A robust, optimal, and maintainable programming language
-  maintainers:
-    - bratishkaerik@landless-city.net
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
-  categories:
-    - dev-lang
-- repo: liguros_develop
-  srcname: dev-lang/zig
-  visiblename: dev-lang/zig
-  version: 0.16.0
-  origversion: null
-  status: legacy
-  summary: A robust, optimal, and maintainable programming language
-  maintainers:
-    - bratishkaerik@landless-city.net
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT ) || ( Apache-2.0-with-LLVM-exceptions Apache-2.0 MIT BSD-2 ) public-domain BSD-2 ZPL ISC HPND BSD inner-net LGPL-2.1+
-  categories:
-    - dev-lang
+    - MIT
 - repo: liguros_develop
   srcname: dev-lang/zig-bin
   visiblename: dev-lang/zig-bin
@@ -1522,13 +1560,13 @@
   categories:
     - dev-lang
 - repo: macports
-  srcname: lang/zig
-  binname: zig
-  visiblename: zig
-  version: "0.17"
+  srcname: lang/zig-0.15
+  binname: zig-0.15
+  visiblename: zig-0.15
+  version: 0.15.2
   origversion: null
   status: legacy
-  summary: Zig programming language
+  summary: Zig programming language 0.15
   maintainers:
     - nomaintainer@macports.org
   licenses:
@@ -1640,32 +1678,6 @@
   licenses:
     - MIT
 - repo: nix_stable_24_05
-  srcname: zig_0_10
-  visiblename: zig
-  version: 0.10.1
-  origversion: null
-  status: legacy
-  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - superjoe30@gmail.com
-    - torres.anderson.85@protonmail.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: zig_0_11
-  visiblename: zig
-  version: 0.11.0
-  origversion: null
-  status: legacy
-  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - superjoe30@gmail.com
-    - torres.anderson.85@protonmail.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
   srcname: zig_0_9
   visiblename: zig
   version: 0.9.1
@@ -1675,18 +1687,6 @@
   maintainers:
     - superjoe30@gmail.com
     - torres.anderson.85@protonmail.com
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: zig
-  visiblename: zig
-  version: 0.13.0
-  origversion: null
-  status: outdated
-  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - superjoe30@gmail.com
     - figsoda@pm.me
   licenses:
     - MIT
@@ -1819,17 +1819,6 @@
   version: 0.16.0
   origversion: null
   status: outdated
-  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - tristan.ross@midstall.com
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: zig
-  visiblename: zig
-  version: 0.17.1
-  origversion: null
-  status: newest
   summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
   maintainers:
     - tristan.ross@midstall.com
@@ -1934,12 +1923,17 @@
     - tristan.ross@midstall.com
   licenses:
     - MIT
-- repo: pld
+- repo: nix_unstable
   srcname: zig
   visiblename: zig
-  version: 0.17.0
-  origversion: 0.17.0-1
-  status: outdated
+  version: 0.17.1
+  origversion: null
+  status: newest
+  summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+  maintainers:
+    - tristan.ross@midstall.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: zig_0_17
   visiblename: zig
@@ -2230,7 +2224,7 @@
     - zig-rpm-macros0.14
   visiblename: zig0.14
   version: 0.14.1
-  origversion: 0.14.1-2.6
+  origversion: 0.14.1-2.7
   status: legacy
   summary: Compiler for the Zig language
   licenses:
@@ -2248,7 +2242,7 @@
     - zig-rpm-macros0.15
   visiblename: zig0.15
   version: 0.15.2
-  origversion: 0.15.2-3.1
+  origversion: 0.15.2-3.2
   status: legacy
   summary: Compiler for the Zig language
   licenses:
@@ -2266,7 +2260,7 @@
     - zig-rpm-macros0.16
   visiblename: zig0.16
   version: 0.16.0
-  origversion: 0.16.0-2.1
+  origversion: 0.16.0-2.2
   status: legacy
   summary: Compiler for the Zig language
   licenses:
@@ -2284,7 +2278,7 @@
     - zig-rpm-macros0.17
   visiblename: zig0.17
   version: 0.17.1
-  origversion: 0.17.1-1.1
+  origversion: 0.17.1-1.2
   status: newest
   summary: Compiler for the Zig language
   licenses:
@@ -2337,6 +2331,12 @@
     - pkgsrc-users@netbsd.org
   categories:
     - lang
+- repo: pld
+  srcname: zig
+  visiblename: zig
+  version: 0.17.0
+  origversion: 0.17.0-1
+  status: outdated
 - repo: ravenports
   srcname: zig
   binname: zig
@@ -2381,7 +2381,7 @@
   subrepo: versions
   binname: zig-dev
   visiblename: zig-dev
-  version: 0.18.0-dev.1708
+  version: 0.18.0-dev.1831
   origversion: null
   status: untrusted
   licenses:
@@ -2419,12 +2419,12 @@
   srcname: zig
   binname: zig
   visiblename: zig
-  version: 0.17.0
+  version: 0.17.1
   origversion: null
-  status: outdated
+  status: newest
   summary: General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software.
   maintainers:
-    - josephriches@gmail.com
+    - jared@jaredcervantes.com
   licenses:
     - MIT
   categories:
@@ -2433,12 +2433,12 @@
   srcname: zig
   binname: zig-dbginfo
   visiblename: zig-dbginfo
-  version: 0.17.0
+  version: 0.17.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Debug symbols for zig
   maintainers:
-    - josephriches@gmail.com
+    - jared@jaredcervantes.com
   licenses:
     - MIT
   categories:
@@ -2473,20 +2473,6 @@
   summary: A general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
   maintainers:
     - starkos@disroot.org
-- repo: terra_rawhide
-  srcname: zig-master
-  binname: zig-master-doc
-  visiblename: zig-master-doc
-  version: 0.18.0~dev.1345
-  origversion: 0.18.0~dev.1345+048b3ec32-2.fcrawhide
-  status: ignored
-  summary: Documentation for Zig
-  maintainers:
-    - roachy@fyralabs.com
-  licenses:
-    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
-  categories:
-    - Unspecified
 - repo: t2
   srcname: zig
   visiblename: zig
@@ -2500,6 +2486,20 @@
     - MIT
   categories:
     - extra/development
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: zig0.14
+  binnames:
+    - zig0.14
+    - zig0.14-dev
+  visiblename: zig0.14
+  version: 0.14.1~us1
+  origversion: 0.14.1~us1-0ubuntu4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/devel
 - repo: termux
   srcname: zig
   binname: zig
@@ -2552,16 +2552,6 @@
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
     - Development/Debug
-- repo: vylen
-  subrepo: extra
-  srcname: zig
-  visiblename: zig
-  version: 0.17.1
-  origversion: 0.17.1-1
-  status: newest
-  summary: A general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
-  maintainers:
-    - wonkru-dev@proton.me
 - repo: terra_rawhide
   srcname: zig-master
   binname: zig-master-debuginfo
@@ -2604,20 +2594,20 @@
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
     - Development/Debug
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: zig0.15
-  binnames:
-    - zig0.15
-    - zig0.15-dev
-  visiblename: zig0.15
-  version: 0.15.2~us1
-  origversion: 0.15.2~us1-0ubuntu1
-  status: outdated
+- repo: terra_rawhide
+  srcname: zig-master
+  binname: zig-master-doc
+  visiblename: zig-master-doc
+  version: 0.18.0~dev.1345
+  origversion: 0.18.0~dev.1345+048b3ec32-2.fcrawhide
+  status: ignored
+  summary: Documentation for Zig
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
-    - universe/devel
+    - Unspecified
 - repo: terra_rawhide
   srcname: zig-master
   binname: zig-master-libs
@@ -2660,6 +2650,20 @@
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
     - Unspecified
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: zig0.15
+  binnames:
+    - zig0.15
+    - zig0.15-dev
+  visiblename: zig0.15
+  version: 0.15.2~us1
+  origversion: 0.15.2~us1-0ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/devel
 - repo: terra_rawhide
   srcname: zig-master-bootstrap
   binname: zig-master-bootstrap-debuginfo
@@ -2736,7 +2740,7 @@
   visiblename: zig0.15
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: compatibility build for ${realname} 0.15.2
   maintainers:
     - sentrycraft123@gmail.com
@@ -2750,7 +2754,7 @@
   visiblename: zig0.15
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: compatibility build for ${realname} 0.15.2
   maintainers:
     - sentrycraft123@gmail.com
@@ -2764,7 +2768,7 @@
   visiblename: zig0.15-debuginfo
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Debug information for package zig0.15
   maintainers:
     - sentrycraft123@gmail.com
@@ -2778,7 +2782,7 @@
   visiblename: zig0.15-debuginfo
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Debug information for package zig0.15
   maintainers:
     - sentrycraft123@gmail.com
@@ -2792,7 +2796,7 @@
   visiblename: zig0.15-debugsource
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Debug sources for package zig0.15
   maintainers:
     - sentrycraft123@gmail.com
@@ -2806,7 +2810,7 @@
   visiblename: zig0.15-debugsource
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Debug sources for package zig0.15
   maintainers:
     - sentrycraft123@gmail.com
@@ -2820,7 +2824,7 @@
   visiblename: zig0.15-libs
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Zig Standard Library
   maintainers:
     - sentrycraft123@gmail.com
@@ -2834,10 +2838,136 @@
   visiblename: zig0.15-rpm-macros
   version: 0.15.2
   origversion: 0.15.2-2.fcrawhide~bootstrap
-  status: outdated
+  status: legacy
   summary: Common RPM macros for zig0.15
   maintainers:
     - sentrycraft123@gmail.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16
+  visiblename: zig0.16
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Programming language for maintaining robust, optimal, and reusable software
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16
+  visiblename: zig0.16
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Programming language for maintaining robust, optimal, and reusable software
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-debuginfo
+  visiblename: zig0.16-debuginfo
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Debug information for package zig0.16
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-debuginfo
+  visiblename: zig0.16-debuginfo
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Debug information for package zig0.16
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-debugsource
+  visiblename: zig0.16-debugsource
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Debug sources for package zig0.16
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-debugsource
+  visiblename: zig0.16-debugsource
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Debug sources for package zig0.16
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-doc
+  visiblename: zig0.16-doc
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Documentation for zig0.16
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-libs
+  visiblename: zig0.16-libs
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: zig0.16 Standard Library
+  maintainers:
+    - roachy@fyralabs.com
+  licenses:
+    - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zig0.16
+  binname: zig0.16-rpm-macros
+  visiblename: zig0.16-rpm-macros
+  version: 0.16.0
+  origversion: 0.16.0-1.fcrawhide
+  status: outdated
+  summary: Common RPM macros for zig0.16
+  maintainers:
+    - roachy@fyralabs.com
   licenses:
     - MIT AND NCSA AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND Inner-Net-2.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND GFDL-1.1-or-later AND ZPL-2.1
   categories:
@@ -2870,15 +3000,15 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/devel
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: zig0.14
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: zig0.15
   binnames:
-    - zig0.14
-    - zig0.14-dev
-  visiblename: zig0.14
-  version: 0.14.1~us1
-  origversion: 0.14.1~us1-0ubuntu4
+    - zig0.15
+    - zig0.15-dev
+  visiblename: zig0.15
+  version: 0.15.2~us1
+  origversion: 0.15.2~us1-0ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2907,20 +3037,6 @@
   visiblename: zig0.16
   version: 0.16.0~us1
   origversion: 0.16.0~us1-0ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/devel
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: zig0.15
-  binnames:
-    - zig0.15
-    - zig0.15-dev
-  visiblename: zig0.15
-  version: 0.15.2~us1
-  origversion: 0.15.2~us1-0ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2953,6 +3069,16 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
+- repo: vylen
+  subrepo: extra
+  srcname: zig
+  visiblename: zig
+  version: 0.17.1
+  origversion: 0.17.1-1
+  status: newest
+  summary: A general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+  maintainers:
+    - wonkru-dev@proton.me
 - repo: wikidata
   srcname: Q104604630
   visiblename: Zig
