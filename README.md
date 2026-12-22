@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,478 · **Forks**: 3,060 · **Open issues**: 13,514 · **Contributors**: 1,124
+- **Stars**: 43,472 · **Forks**: 3,061 · **Open issues**: 13,514 · **Contributors**: 1,124
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 9537 · **Open PRs**: 0 · **Closed issues**: 11002 · **Open issues**: 2512 · **Commits**: 41997
+- **Releases**: 21 · **Merged PRs**: 9537 · **Open PRs**: 0 · **Closed issues**: 11004 · **Open issues**: 2510 · **Commits**: 41997
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 216 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 815 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 1239 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 1588 |
-| 360d | 2025-12-26 | 0 | 0 | 0 | 3 | 0 | 2095 |
-| last720d | 2024-12-31 | 3 | 1200 | 0 | 1277 | 611 | 9942 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 216 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 815 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 1239 |
+| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 1588 |
+| 360d | 2025-12-27 | 0 | 0 | 0 | 3 | 0 | 2095 |
+| last720d | 2025-01-01 | 3 | 1193 | 0 | 1274 | 610 | 9930 |
 
 ## Release assets
 
@@ -71,6 +71,21 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [zig-bootstrap-0.15.1.tar.xz](https://github.com/ziglang/zig/releases/download/0.15.1/zig-bootstrap-0.15.1.tar.xz) | 50.3 MiB | `other` |
 | [zig-bootstrap-0.15.1.tar.xz.minisig](https://github.com/ziglang/zig/releases/download/0.15.1/zig-bootstrap-0.15.1.tar.xz.minisig) | 322 B | `other` |
+
+## Distribution status
+
+Reported by **245** distros on [repology.org](https://repology.org/project/zig). **49** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Ubuntu 26.04 LTS | `0.15.2~us1` | ⚠️ outdated |
+| Arch | `0.17.1` | ✅ latest |
+| Homebrew | `0.17.1` | ✅ latest |
+| Fedora rawhide | `0.17.1` | ✅ latest |
+| Nix unstable | `0.17.1` | ✅ latest |
+| Void | `0.13.0` | ⚠️ outdated |
+| Alpine edge | `0.17.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.17.0` | 🪦 legacy |
 
 ## Improve this data
 
@@ -81,4 +96,4 @@ Install metadata for zig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:21:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:36:37Z._
