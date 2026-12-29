@@ -48,22 +48,22 @@ x install zig
 
 ## 流行度
 
-- **Star**: 43,388 · **Fork**: 3,056 · **开放 issue**: 13,514 · **贡献者**: 1,124
+- **Star**: 43,389 · **Fork**: 3,055 · **开放 issue**: 13,514 · **贡献者**: 1,124
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 9537 · **开放 PR**: 0 · **已关闭 issue**: 11008 · **开放 issue**: 2506 · **提交数**: 41997
+- **发布数**: 21 · **已合并 PR**: 9537 · **开放 PR**: 0 · **已关闭 issue**: 11007 · **开放 issue**: 2507 · **提交数**: 41997
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 100 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 622 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 1223 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 1561 |
-| 360d | 2026-01-02 | 0 | 0 | 0 | 3 | 0 | 2070 |
-| last720d | 2025-01-07 | 3 | 1170 | 0 | 1254 | 601 | 9897 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 100 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 622 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 1223 |
+| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 1561 |
+| 360d | 2026-01-03 | 0 | 0 | 0 | 3 | 0 | 2070 |
+| last720d | 2025-01-08 | 3 | 1167 | 0 | 1254 | 600 | 9893 |
 
 ## Release 资产
 
@@ -71,6 +71,21 @@ x install zig
 |------|-----:|----------|
 | [zig-bootstrap-0.15.1.tar.xz](https://github.com/ziglang/zig/releases/download/0.15.1/zig-bootstrap-0.15.1.tar.xz) | 50.3 MiB | `other` |
 | [zig-bootstrap-0.15.1.tar.xz.minisig](https://github.com/ziglang/zig/releases/download/0.15.1/zig-bootstrap-0.15.1.tar.xz.minisig) | 322 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/zig) 上共有 **266** 个发行版报告此项目。**50** 个 ✅ 已是最新上游版本，**75** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Ubuntu 26.04 LTS | `0.15.2~us1` | ⚠️ outdated |
+| Arch | `0.17.1` | ✅ latest |
+| Homebrew | `0.15.2` | 🪦 legacy |
+| Fedora rawhide | `0.17.1` | ✅ latest |
+| Nix unstable | `0.17.1` | ✅ latest |
+| Void | `0.13.0` | ⚠️ outdated |
+| Alpine edge | `0.17.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.17.0` | 🪦 legacy |
 
 ## 改进这些数据
 
@@ -81,4 +96,4 @@ zig 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:03:32Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:14:48Z._
